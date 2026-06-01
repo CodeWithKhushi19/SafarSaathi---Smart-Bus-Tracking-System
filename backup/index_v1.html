@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SafarSaathi – Smart Bus Tracking</title>
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+  <div class="nav-shell">
+    <a href="#" class="nav-brand" aria-label="SafarSaathi home">
+      <span class="brand-icon" aria-hidden="true">🚌</span>
+      <span class="brand-text">SafarSaathi</span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      id="navToggle"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="navMenu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#track" class="nav-link">Track Bus</a>
+        <a href="#routes" class="nav-link">Routes</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </div>
+      <a href="#Help" class="nav-link">Help</a>
+      <div class="lang-dropdown">
+        <button class="lang-btn" id="langBtn">EN </button>
+        <div class="lang-menu" id="langMenu">
+          <div class="lang-option" data-lang="en">English</div>
+          <div class="lang-option" data-lang="hi">Hindi</div>
+        </div>
+      </div>
+      <a href="login.html" class="login-btn secondary">Login</a>
+      <a href="signup.html" class="login-btn">Sign Up</a>
+
+    </div>
+  </div>
+</nav>
+
+    <div class="page-container">
+      <header class="app-header">
+        <h1>SafarSaathi</h1>
+        <p class="tagline">Aapka har safar ka saathi</p>
+      </header>
+
+      <main class="main-card">
+        <button id="findBusesBtn" class="primary-btn">
+  <span class="btn-text">Find Nearby Buses</span>
+  <span class="loader" id="loader"></span>
+</button>
+
+<!-- Map section -->
+<div id="mapSection" class="map-embed-container hidden">
+  <iframe
+    width="100%"
+    height="300"
+    frameborder="0"
+    loading="lazy"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.575022750921!2d77.209016!3d28.613900!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b3cb96b9f%3A0x14d1ba8f8f1b1f1b!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+    allowfullscreen=""
+    referrerpolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
+
+
+
+<!-- Route search section -->
+<section id="routeSearchSection" class="route-search-section hidden">
+  <h2>Search Bus Route</h2>
+
+  <div class="filter-buttons">
+    <button id="filterAll" class="primary-btn" style="margin-right: 0.5rem;">All</button>
+    <button id="filterGovernment" class="primary-btn" style="margin-right: 0.5rem;">Government</button>
+    <button id="filterPrivate" class="primary-btn" style="margin-right: 0.5rem;">Private</button>
+    <button id="filterCollege" class="primary-btn">College</button>
+  </div>
+
+  <div class="route-form">
+    <div class="form-group">
+      <label for="fromInput">From Location</label>
+      <input type="text" id="fromInput" class="search-input" placeholder="e.g. Meerut" />
+    </div>
+    <div class="form-group">
+      <label for="toInput">To Location</label>
+      <input type="text" id="toInput" class="search-input" placeholder="e.g. Delhi" />
+    </div>
+    <button id="searchRouteBtn" class="primary-btn search-btn">
+      <span class="btn-text">Search Buses</span>
+    </button>
+  </div>
+
+  <div id="busList" class="bus-list"></div>
+</section>
+
+      
+        <!-- Google Map (iframe embed, no API key) -->
+        <!-- Google Map (hidden by default) -->
+<!-- <div id="mapSection" class="map-embed-container hidden">
+  <iframe
+    width="100%"
+    height="300"
+    frameborder="0"
+    loading="lazy"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.575022750921!2d77.209016!3d28.613900!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b3cb96b9f%3A0x14d1ba8f8f1b1f1b!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+    allowfullscreen=""
+    referrerpolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div> -->
+      </main>
+    </div>
+
+    <!-- Divider above footer -->
+<div class="footer-divider"></div>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-column">
+        <h3 class="footer-logo">🚌 SafarSaathi</h3>
+        <p class="footer-tagline">Your Smart Travel Companion</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#track">Track Bus</a></li>
+          <li><a href="#routes">Routes</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact Info</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:support@safarsaathi.com">support@safarsaathi.com</a></li>
+          <li><span>+91-XXXXXXXXXX</span></li>
+          <li><span>India</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 SafarSaathi. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

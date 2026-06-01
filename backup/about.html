@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About SafarSaathi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      color: #ffffff;
+      background: linear-gradient(135deg, #5b6dfb 0%, #7c3aed 45%, #3b82f6 100%);
+      padding: 24px;
+    }
+
+    .page-wrapper {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+    }
+
+    .hero-section {
+      text-align: center;
+      padding: 72px 28px;
+      margin-bottom: 24px;
+    }
+
+    .hero-section h1 {
+      font-size: clamp(2.2rem, 4vw, 3.6rem);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero-section p {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .section-card {
+      padding: 32px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .section-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 44px rgba(15, 23, 42, 0.22);
+    }
+
+    .section-card h2 {
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+
+    .section-card p {
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.98rem;
+    }
+
+    .features-section {
+      margin-bottom: 24px;
+    }
+
+    .features-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .features-header h2 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+
+    .features-header p {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      padding: 24px 20px;
+      text-align: left;
+      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.17);
+      box-shadow: 0 20px 36px rgba(15, 23, 42, 0.18);
+    }
+
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 16px;
+      margin-bottom: 16px;
+      font-size: 1.5rem;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .feature-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .mission-section {
+      padding: 32px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .mission-section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+    }
+
+    .mission-section p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.8;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.88);
+      text-decoration: none;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .footer p {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 980px) {
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 16px;
+      }
+
+      .hero-section,
+      .section-card,
+      .mission-section {
+        padding: 24px 18px;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .footer-links {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <section class="hero-section glass-card">
+      <h1>About SafarSaathi</h1>
+      <p>Your Smart Travel Companion</p>
+    </section>
+
+    <section class="content-grid">
+      <div class="section-card glass-card">
+        <h2>Who We Are</h2>
+        <p>
+          SafarSaathi is designed to make everyday bus travel simpler, smarter, and less stressful.
+          Our platform helps commuters quickly find nearby buses, track their movement, and view
+          estimated arrival times so they can plan their journeys with confidence.
+        </p>
+        <br />
+        <p>
+          By combining real-time location support with helpful travel updates, SafarSaathi aims to
+          solve common daily commuting problems such as uncertain wait times, missed buses, and lack
+          of route visibility.
+        </p>
+      </div>
+
+      <div class="section-card glass-card">
+        <h2>Why It Matters</h2>
+        <p>
+          Public transport should feel dependable and easy to use. SafarSaathi improves the travel
+          experience by giving users the right information at the right time, helping them save time
+          and travel more efficiently every day.
+        </p>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="features-header">
+        <h2>Key Features</h2>
+        <p>Smart tools built for modern daily travel</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card glass-card">
+          <div class="feature-icon">🚌</div>
+          <h3>Live Bus Tracking</h3>
+          <p>Track nearby buses in a clear and simple way to know where your ride is in real time.</p>
+        </div>
+
+        <div class="feature-card glass-card">
+          <div class="feature-icon">📍</div>
+          <h3>Real-Time Location Access</h3>
+          <p>Use your current location to discover buses around you and improve route awareness.</p>
+        </div>
+
+        <div class="feature-card glass-card">
+          <div class="feature-icon">⏱️</div>
+          <h3>Accurate ETA Prediction</h3>
+          <p>Get estimated arrival times that help reduce waiting confusion and improve planning.</p>
+        </div>
+
+        <div class="feature-card glass-card">
+          <div class="feature-icon">✨</div>
+          <h3>User-Friendly Interface</h3>
+          <p>Enjoy a clean and accessible interface that keeps important travel details easy to read.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-section glass-card">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to improve the public transport experience through accessibility, smarter
+        travel tools, and reliable bus information. SafarSaathi is built to support better commuting
+        decisions and make travel more convenient for everyone.
+      </p>
+    </section>
+
+    <footer class="footer glass-card">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <p>© 2026 SafarSaathi. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

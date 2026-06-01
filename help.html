@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center | SafarSaathi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand" aria-label="SafarSaathi home">
+        <span class="brand-icon" aria-hidden="true">🚌</span>
+        <span class="brand-text">SafarSaathi</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#track" class="nav-link">Track Bus</a>
+          <a href="routes.html" class="nav-link">Routes</a>
+          <a href="contact.html" class="nav-link">Contact Us</a>
+          <a href="about.html" class="nav-link">About Us</a>
+        </div>
+        <a href="help.html" class="nav-link active">Help</a>
+        <div class="lang-dropdown">
+          <button class="lang-btn" id="langBtn">EN </button>
+          <div class="lang-menu" id="langMenu">
+            <div class="lang-option" data-lang="en">English</div>
+            <div class="lang-option" data-lang="hi">Hindi</div>
+          </div>
+        </div>
+        <a href="login.html" class="login-btn secondary">Login</a>
+        <a href="signup.html" class="login-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Container -->
+  <div class="page-container">
+    <header class="routes-header">
+      <h1>Help Center & FAQ</h1>
+      <p>Find answers to common commute queries, troubleshooting guides, and urgent helpline support.</p>
+    </header>
+
+    <!-- Emergency Assistance Box -->
+    <section class="emergency-assistance-box">
+      <h2>⚠️ Emergency Assistance Desk</h2>
+      <p>If you are currently on board a bus and experiencing a safety or medical crisis, please contact emergency numbers immediately:</p>
+      <div class="emergency-contacts">
+        <div class="emergency-contact-card">
+          <div class="contact-name">National Emergency Support</div>
+          <div class="contact-number">112</div>
+        </div>
+        <div class="emergency-contact-card">
+          <div class="contact-name">Medical & Ambulance Unit</div>
+          <div class="contact-number">102</div>
+        </div>
+        <div class="emergency-contact-card">
+          <div class="contact-name">Safar Saathi Safety Desk</div>
+          <div class="contact-number">+91-XXXXXXXXXX</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Grid Content -->
+    <main class="help-sections-grid">
+      
+      <!-- Left Column: FAQ Accordion -->
+      <section class="glass-card help-card">
+        <h2>Frequently Asked Questions</h2>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;">
+          
+          <details class="faq-item">
+            <summary>How does Safar Saathi track buses live?</summary>
+            <p>Our platform interfaces with GPS trackers installed on all partner private and government buses. This data is processed dynamically to display exact routes and ETA coordinates on your map screen.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Why is the location permission required?</summary>
+            <p>Safar Saathi requires browser location access to scan and display buses matching routes near you. Your coordinates are handled securely and never stored on our databases.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are private college buses trackable by general public?</summary>
+            <p>No, college shuttle transits are labeled as College buses and are optimized for university student schedules. Fares and timings are pre-set for university pathways.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I reset my account password?</summary>
+            <p>Currently, Safar Saathi utilizes browser localStorage for demo credentials. If you forget your credentials, you can re-register a new account on the Signup page.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What should I do if a bus schedule is incorrect?</summary>
+            <p>Please log a request with the exact bus number and route using our Contact Us form. We cross-verify details with operators to resolve layout errors.</p>
+          </details>
+
+        </div>
+      </section>
+
+      <!-- Right Column: Support & Step Guides -->
+      <section class="glass-card help-card">
+        <h2>Troubleshooting Guides</h2>
+        
+        <div class="help-guide-item" style="margin-top: 16px;">
+          <h3>🔑 Account & Registration Help</h3>
+          <p>Make sure to enter a valid email during signup. Credentials are saved locally on your browser. If you clear your browser history or cache, you may need to register again to log in.</p>
+        </div>
+
+        <div class="help-guide-item">
+          <h3>🔍 Route Search Help</h3>
+          <p>To search routes, first click "Find Nearby Buses" on the home page (which checks if you are logged in). Once verified, enter your origin (e.g. Meerut) and destination (e.g. Delhi) in the search boxes and click Search.</p>
+        </div>
+
+        <div class="help-guide-item">
+          <h3>📍 Geolocation & Map Assistance</h3>
+          <p>If you see a geolocation error, ensure that location services are enabled on your device (GPS) and that you have granted layout access permissions to the browser on Safar Saathi.</p>
+        </div>
+
+        <div class="help-guide-item" style="margin-bottom: 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.06);">
+          <h3>✉️ Submit Support Request</h3>
+          <p>Can't find what you are looking for? Send a direct ticket to our customer desk on our dedicated <a href="contact.html" style="color: var(--accent-color); text-decoration: underline; font-weight: 600;">Contact Us</a> page.</p>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-divider"></div>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h3 class="footer-logo">🚌 SafarSaathi</h3>
+          <p class="footer-tagline">Your Smart Travel Companion</p>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#track">Track Bus</a></li>
+            <li><a href="routes.html">Routes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@safarsaathi.com">support@safarsaathi.com</a></li>
+            <li><span>+91-XXXXXXXXXX</span></li>
+            <li><span>India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SafarSaathi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline Lightweight Navigation Toggle Logic -->
+  <script>
+    // Navigation Menu Toggle Logic
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+        navToggle.classList.toggle('active');
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', !expanded);
+      });
+    }
+
+    // Language Dropdown Toggle Logic
+    const langBtn = document.getElementById("langBtn");
+    const langMenu = document.getElementById("langMenu");
+    
+    if (langBtn && langMenu) {
+      langBtn.addEventListener("click", () => {
+        langMenu.classList.toggle("show");
+      });
+    }
+  </script>
+</body>
+</html>

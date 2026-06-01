@@ -499,11 +499,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (category === "all") {
         bus.style.display = "grid";
-      } else if (category === "government" && busType === "GOVERNMENT") {
+      } else if (category === "government" && busType === "government") {
         bus.style.display = "grid";
-      } else if (category === "private" && busType === "PRIVATE") {
+      } else if (category === "private" && busType === "private") {
         bus.style.display = "grid";
-      } else if (category === "college" && busType === "COLLEGE") {
+      } else if (category === "college" && busType === "college") {
         bus.style.display = "grid";
       } else {
         bus.style.display = "none";

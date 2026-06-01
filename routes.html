@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bus Routes | SafarSaathi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-shell">
+      <a href="index.html" class="nav-brand" aria-label="SafarSaathi home">
+        <span class="brand-icon" aria-hidden="true">🚌</span>
+        <span class="brand-text">SafarSaathi</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="index.html#track" class="nav-link">Track Bus</a>
+          <a href="routes.html" class="nav-link active">Routes</a>
+          <a href="contact.html" class="nav-link">Contact Us</a>
+          <a href="about.html" class="nav-link">About Us</a>
+        </div>
+        <a href="help.html" class="nav-link">Help</a>
+        <div class="lang-dropdown">
+          <button class="lang-btn" id="langBtn">EN </button>
+          <div class="lang-menu" id="langMenu">
+            <div class="lang-option" data-lang="en">English</div>
+            <div class="lang-option" data-lang="hi">Hindi</div>
+          </div>
+        </div>
+        <a href="login.html" class="login-btn secondary">Login</a>
+        <a href="signup.html" class="login-btn">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Container -->
+  <div class="page-container">
+    <header class="routes-header">
+      <h1>Popular Bus Routes</h1>
+      <p>Search and explore active transit catalogs around Meerut, Delhi, Noida, and Ghaziabad.</p>
+    </header>
+
+    <!-- Search and Filters Section -->
+    <main class="main-card">
+      <div class="routes-search-box">
+        <div class="routes-search-input-wrapper">
+          <input type="text" id="routeSearchInput" class="routes-search-input" placeholder="Search by origin or destination (e.g. Meerut, Delhi)...">
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons" style="margin-bottom: 24px;">
+        <button id="filterBtnAll" class="primary-btn" style="margin-right: 0.5rem;">All</button>
+        <button id="filterBtnGovernment" class="primary-btn" style="margin-right: 0.5rem;">Government</button>
+        <button id="filterBtnPrivate" class="primary-btn" style="margin-right: 0.5rem;">Private</button>
+        <button id="filterBtnCollege" class="primary-btn">College</button>
+      </div>
+
+      <!-- Routes List -->
+      <div class="routes-grid-list" id="routesList">
+        
+        <!-- Route 1 -->
+        <div class="route-item-card" data-type="government" data-search="meerut delhi isbt government express timings fare status active">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Meerut</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Delhi (ISBT)</span>
+            </div>
+            <div class="route-meta">Route #M101 • Rapid Transit Expressway corridor</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Frequency</span>
+            <span class="route-value">Every 15 mins</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹140</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-active">● Active</span>
+          </div>
+          <a href="index.html#track" class="track-bus-btn" style="text-decoration: none; text-align: center;">Track Live</a>
+        </div>
+
+        <!-- Route 2 -->
+        <div class="route-item-card" data-type="private" data-search="noida sector 62 ghaziabad rajnagar private ac shuttle timings fare status active">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Noida Sector 62</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Ghaziabad (Rajnagar)</span>
+            </div>
+            <div class="route-meta">Route #NG202 • Metro Shuttle & Link Service</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Frequency</span>
+            <span class="route-value">Every 20 mins</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹80</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-active">● Active</span>
+          </div>
+          <a href="index.html#track" class="track-bus-btn" style="text-decoration: none; text-align: center;">Track Live</a>
+        </div>
+
+        <!-- Route 3 -->
+        <div class="route-item-card" data-type="college" data-search="meerut noida sector 62 college connect special timings fare status active">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Meerut</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Noida Sector 62</span>
+            </div>
+            <div class="route-meta">Route #MC303 • Student Dedicated Service</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Timing</span>
+            <span class="route-value">07:30 AM / 04:30 PM</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹95</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-active">● Active</span>
+          </div>
+          <a href="index.html#track" class="track-bus-btn" style="text-decoration: none; text-align: center;">Track Live</a>
+        </div>
+
+        <!-- Route 4 -->
+        <div class="route-item-card" data-type="government" data-search="delhi anand vihar noida sector 62 government dtc shuttle timings fare status active">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Delhi (Anand Vihar)</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Noida Sector 62</span>
+            </div>
+            <div class="route-meta">Route #DN404 • City transit service</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Frequency</span>
+            <span class="route-value">Every 10 mins</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹40</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-active">● Active</span>
+          </div>
+          <a href="index.html#track" class="track-bus-btn" style="text-decoration: none; text-align: center;">Track Live</a>
+        </div>
+
+        <!-- Route 5 -->
+        <div class="route-item-card" data-type="government" data-search="ghaziabad delhi isbt government express timings fare status inactive">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Ghaziabad</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Delhi (ISBT)</span>
+            </div>
+            <div class="route-meta">Route #GD505 • Expressway direct transit</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Frequency</span>
+            <span class="route-value">Every 30 mins</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹70</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-inactive">● Suspended</span>
+          </div>
+          <a href="#" class="track-bus-btn" style="text-decoration: none; text-align: center; opacity: 0.5; pointer-events: none;">Offline</a>
+        </div>
+
+        <!-- Route 6 -->
+        <div class="route-item-card" data-type="private" data-search="noida sector 62 delhi anand vihar private sleeper express timings fare status active">
+          <div class="route-main-info">
+            <div class="route-path">
+              <span>Noida Sector 62</span>
+              <span class="route-path-arrow">➔</span>
+              <span>Delhi (Anand Vihar)</span>
+            </div>
+            <div class="route-meta">Route #ND606 • Regional Coach Express</div>
+          </div>
+          <div class="route-timing">
+            <span class="route-label">Frequency</span>
+            <span class="route-value">Every 25 mins</span>
+          </div>
+          <div class="route-fare">
+            <span class="route-label">Est. Fare</span>
+            <span class="route-value">₹50</span>
+          </div>
+          <div>
+            <span class="route-status-badge route-status-active">● Active</span>
+          </div>
+          <a href="index.html#track" class="track-bus-btn" style="text-decoration: none; text-align: center;">Track Live</a>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-divider"></div>
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h3 class="footer-logo">🚌 SafarSaathi</h3>
+          <p class="footer-tagline">Your Smart Travel Companion</p>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#track">Track Bus</a></li>
+            <li><a href="routes.html">Routes</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:support@safarsaathi.com">support@safarsaathi.com</a></li>
+            <li><span>+91-XXXXXXXXXX</span></li>
+            <li><span>India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SafarSaathi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline Lightweight Navigation & Search Logic -->
+  <script>
+    // Navigation Menu Toggle Logic
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    
+    if (navToggle && navMenu) {
+      navToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('open');
+        navToggle.classList.toggle('active');
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', !expanded);
+      });
+    }
+
+    // Language Dropdown Toggle Logic
+    const langBtn = document.getElementById("langBtn");
+    const langMenu = document.getElementById("langMenu");
+    
+    if (langBtn && langMenu) {
+      langBtn.addEventListener("click", () => {
+        langMenu.classList.toggle("show");
+      });
+    }
+
+    // Search and Filter Logic
+    const searchInput = document.getElementById('routeSearchInput');
+    const filterAll = document.getElementById('filterBtnAll');
+    const filterGov = document.getElementById('filterBtnGovernment');
+    const filterPri = document.getElementById('filterBtnPrivate');
+    const filterCol = document.getElementById('filterBtnCollege');
+    const routeCards = document.querySelectorAll('.route-item-card');
+
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    function updateRouteDisplay() {
+      routeCards.forEach(card => {
+        const cardType = card.getAttribute('data-type');
+        const cardSearchText = card.getAttribute('data-search').toLowerCase();
+        
+        const matchesCategory = (currentCategory === 'all' || cardType === currentCategory);
+        const matchesSearch = cardSearchText.includes(searchQuery);
+
+        if (matchesCategory && matchesSearch) {
+          card.style.display = 'grid';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Set filter active class
+    const filterBtns = [filterAll, filterGov, filterPri, filterCol];
+    function setBtnActive(activeBtn) {
+      filterBtns.forEach(btn => {
+        if (btn) {
+          btn.style.background = 'rgba(255, 255, 255, 0.05)';
+          btn.style.boxShadow = 'none';
+          btn.style.borderColor = 'var(--card-border)';
+          btn.style.color = 'var(--text-secondary)';
+        }
+      });
+      if (activeBtn) {
+        activeBtn.style.background = 'linear-gradient(135deg, var(--primary-color), var(--secondary-color))';
+        activeBtn.style.borderColor = 'transparent';
+        activeBtn.style.color = 'white';
+        activeBtn.style.boxShadow = '0 4px 12px var(--primary-glow)';
+      }
+    }
+
+    // Initialize all filters
+    setBtnActive(filterAll);
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        updateRouteDisplay();
+      });
+    }
+
+    if (filterAll) {
+      filterAll.addEventListener('click', () => {
+        currentCategory = 'all';
+        setBtnActive(filterAll);
+        updateRouteDisplay();
+      });
+    }
+
+    if (filterGov) {
+      filterGov.addEventListener('click', () => {
+        currentCategory = 'government';
+        setBtnActive(filterGov);
+        updateRouteDisplay();
+      });
+    }
+
+    if (filterPri) {
+      filterPri.addEventListener('click', () => {
+        currentCategory = 'private';
+        setBtnActive(filterPri);
+        updateRouteDisplay();
+      });
+    }
+
+    if (filterCol) {
+      filterCol.addEventListener('click', () => {
+        currentCategory = 'college';
+        setBtnActive(filterCol);
+        updateRouteDisplay();
+      });
+    }
+  </script>
+</body>
+</html>

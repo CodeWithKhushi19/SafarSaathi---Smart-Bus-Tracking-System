@@ -38,11 +38,11 @@
       <div class="nav-links">
         <a href="index.html" class="nav-link active">Home</a>
         <a href="#track" class="nav-link">Track Bus</a>
-        <a href="#routes" class="nav-link">Routes</a>
+        <a href="routes.html" class="nav-link">Routes</a>
         <a href="contact.html" class="nav-link">Contact Us</a>
         <a href="about.html" class="nav-link">About Us</a>
       </div>
-      <a href="#Help" class="nav-link">Help</a>
+      <a href="help.html" class="nav-link">Help</a>
       <div class="lang-dropdown">
         <button class="lang-btn" id="langBtn">EN </button>
         <div class="lang-menu" id="langMenu">
@@ -96,7 +96,17 @@
   </div>
 
   <div class="route-form">
-    <!-- ... From / To / Search button ... -->
+    <div class="form-group">
+      <label for="fromInput">From Location</label>
+      <input type="text" id="fromInput" class="search-input" placeholder="e.g. Meerut" />
+    </div>
+    <div class="form-group">
+      <label for="toInput">To Location</label>
+      <input type="text" id="toInput" class="search-input" placeholder="e.g. Delhi" />
+    </div>
+    <button id="searchRouteBtn" class="primary-btn search-btn">
+      <span class="btn-text">Search Buses</span>
+    </button>
   </div>
 
   <div id="busList" class="bus-list"></div>
@@ -117,6 +127,234 @@
   ></iframe>
 </div> -->
       </main>
+
+      <!-- Section 1: Why Choose Safar Saathi -->
+      <section class="info-section">
+        <h2 class="info-section-title">Why Choose Safar Saathi</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">⏱️</div>
+            <h3>Real-Time Timings</h3>
+            <p>Know exactly when your bus will arrive. Avoid long hours of waiting at bus stops and plan your commutes with precision.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🔒</div>
+            <h3>Verified Operators</h3>
+            <p>All private and government transit operators on our platform are verified, ensuring reliable, licensed, and safe travel.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🌱</div>
+            <h3>Eco-Friendly Travel</h3>
+            <p>Choosing public bus transport reduces carbon footprint. Travel smart and contribute to a greener environment.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Key Features -->
+      <section class="info-section">
+        <h2 class="info-section-title">Key Features</h2>
+        <div class="features-grid-3">
+          <div class="benefit-card">
+            <div class="benefit-icon">🛰️</div>
+            <h3>Live GPS Tracking</h3>
+            <p>View live updates of your bus on the map. Track coordinates dynamically as the bus moves along its route.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🗺️</div>
+            <h3>Route Search</h3>
+            <p>Quickly search bus routes connecting popular stations. Filter by Government, Private, or College buses.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">🔔</div>
+            <h3>Instant Alerts</h3>
+            <p>Receive notifications regarding route delays, bus change updates, or general transit announcements.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: How It Works -->
+      <section class="info-section">
+        <h2 class="info-section-title">How It Works</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Locate Nearby Buses</h3>
+            <p>Click "Find Nearby Buses" on the home dashboard to scan all active vehicles close to your current location.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Select Route</h3>
+            <p>Type in your origin and destination to filter operators. Look at fares, bus frequencies, and timings.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Board & Track</h3>
+            <p>Use the live tracking map to view estimated arrival times and board your bus without any hassle.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Popular Routes Preview -->
+      <section class="info-section">
+        <h2 class="info-section-title">Popular Routes Preview</h2>
+        <div class="bus-list">
+          <div class="bus-item" style="animation: none;">
+            <div class="bus-icon">🚌</div>
+            <div class="bus-info">
+              <h3>Meerut ➔ Delhi (ISBT)</h3>
+              <p>Government Express • Every 15 mins • ₹140</p>
+            </div>
+            <div class="bus-type bus-type-government">Active</div>
+            <a href="routes.html" class="track-bus-btn" style="text-decoration: none;">View Schedule</a>
+          </div>
+          <div class="bus-item" style="animation: none;">
+            <div class="bus-icon">🚌</div>
+            <div class="bus-info">
+              <h3>Noida ➔ Ghaziabad</h3>
+              <p>Private AC Shuttle • Every 20 mins • ₹80</p>
+            </div>
+            <div class="bus-type bus-type-private">Active</div>
+            <a href="routes.html" class="track-bus-btn" style="text-decoration: none;">View Schedule</a>
+          </div>
+          <div class="bus-item" style="animation: none;">
+            <div class="bus-icon">🚌</div>
+            <div class="bus-info">
+              <h3>Meerut ➔ Noida Sector 62</h3>
+              <p>College Connect Special • Scheduled • ₹95</p>
+            </div>
+            <div class="bus-type bus-type-college">Active</div>
+            <a href="routes.html" class="track-bus-btn" style="text-decoration: none;">View Schedule</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Live Tracking Benefits -->
+      <section class="info-section">
+        <div class="content-layout-2col">
+          <div class="content-text-block">
+            <h3>Revolutionize Your Commute with Live Tracking</h3>
+            <p>Waiting at the bus stop in uncertainty is a thing of the past. Safar Saathi gives you access to real-time telemetry from active buses. Our live tracking benefits include:</p>
+            <ul class="feature-list">
+              <li>Up-to-the-minute ETA calculations based on traffic speeds.</li>
+              <li>Detailed maps showing stop-by-stop progress.</li>
+              <li>Accurate location access utilizing GPS signals.</li>
+              <li>Reduced waiting times and smarter, stress-free schedules.</li>
+            </ul>
+          </div>
+          <div class="content-graphic-block glass-card">
+            <span style="font-size: 5rem;">🛰️</span>
+            <h4 style="margin-top: 20px; font-weight: 600;">Always In Control</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 10px;">Our backend updates coordinates every 10 seconds to keep accuracy top-tier.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Safety & Reliability -->
+      <section class="info-section">
+        <div class="content-layout-2col">
+          <div class="content-graphic-block glass-card">
+            <span style="font-size: 5rem;">🛡️</span>
+            <h4 style="margin-top: 20px; font-weight: 600;">Secure Journeys</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 10px;">Your travel safety and information privacy are backed by strict security parameters.</p>
+          </div>
+          <div class="content-text-block">
+            <h3>Safety & Reliability as Our Priority</h3>
+            <p>Every single bus route listed on Safar Saathi undergoes thorough safety verifications. We collaborate with municipal corporations and verified private operators to provide safe travel environments.</p>
+            <ul class="feature-list">
+              <li>Emergency assistance desk access in one click.</li>
+              <li>Operator licensing validation and safety checkups.</li>
+              <li>Encrypted data privacy for user location details.</li>
+              <li>Verified student travel support for college transits.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Testimonials -->
+      <section class="info-section">
+        <h2 class="info-section-title">What Our Commuters Say</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"Safar Saathi has changed how I travel from Meerut to Delhi. I can now track the government express bus live, letting me leave my home exactly when needed. Highly recommended!"</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <h4>Amit Sharma</h4>
+                <p>Daily Commuter</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"As a student commuting to Noida, college bus tracking was always a nightmare. Safar Saathi's college bus filter is extremely accurate. I haven't missed my bus since."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div class="author-info">
+                <h4>Pooja Verma</h4>
+                <p>Noida University Student</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div>
+              <div class="stars">★★★★☆</div>
+              <p class="testimonial-text">"The interface is so clean. I love the glassmorphic card design and animations. Live search is fast, and the Hindi translation button is very useful for my parents."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div class="author-info">
+                <h4>Rajesh Gupta</h4>
+                <p>Business Owner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: FAQ Preview -->
+      <section class="info-section">
+        <h2 class="info-section-title">Frequently Asked Questions</h2>
+        <div class="faq-preview-container">
+          <details class="faq-item">
+            <summary>How accurate is the live bus tracking?</summary>
+            <p>Our tracking coordinates are updated in real-time by transit telemetry every 10–15 seconds. High GPS signal accuracy ensures ETAs are correct within a 2-minute margin.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there an extra fare to track buses?</summary>
+            <p>No, live tracking is a completely free utility designed by Safar Saathi for all registered daily commuters.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I filter between private and government transits?</summary>
+            <p>Once you enter your route details, you can toggle between "All", "Government", "Private", and "College" filters using the category buttons at the top of the search section.</p>
+          </details>
+          <p style="text-align: center; margin-top: 20px;"><a href="help.html" style="color: var(--accent-color); font-weight: 600; text-decoration: underline;">View all FAQs on Help Page</a></p>
+        </div>
+      </section>
+
+      <!-- Section 9: Call to Action (CTA) -->
+      <section class="info-section" style="padding-bottom: 40px;">
+        <div class="cta-banner">
+          <h2>Start Commuting Smarter Today</h2>
+          <p>Create a free account on Safar Saathi to unlock precise transit trackers, verified route catalogs, and real-time announcements.</p>
+          <a href="signup.html" class="primary-btn" style="text-decoration: none;">Sign Up Now</a>
+        </div>
+      </section>
+
+      <!-- Section 10: Contact Support Banner -->
+      <section class="info-section" style="padding-top: 10px; padding-bottom: 20px;">
+        <div class="glass-card" style="padding: 24px 30px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 600; color: #fff;">Need further help with tracking or operator issues?</h3>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 4px;">Our customer support desk is active 24/7 to solve your commute problems.</p>
+          </div>
+          <a href="contact.html" class="primary-btn" style="width: auto; padding: 12px 24px; text-decoration: none;">Contact Support</a>
+        </div>
+      </section>
     </div>
 
     <!-- Divider above footer -->
@@ -133,20 +371,20 @@
       <div class="footer-column">
         <h4>Quick Links</h4>
         <ul class="footer-links">
-          ><a href="index.html">Home</a></li>
-          ><a href="#track">Track Bus</a></li>
-          ><a href="#routes">Routes</a></li>
-          ><a href="about.html">About Us</a></li>
-          ><a href="contact.html">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#track">Track Bus</a></li>
+          <li><a href="routes.html">Routes</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
 
       <div class="footer-column">
         <h4>Contact Info</h4>
         <ul class="footer-links">
-          ><a href="mailto:support@safarsaathi.com">support@safarsaathi.com</a></li>
-          ><span>+91-XXXXXXXXXX</span></li>
-          ><span>India</span></li>
+          <li><a href="mailto:support@safarsaathi.com">support@safarsaathi.com</a></li>
+          <li><span>+91-XXXXXXXXXX</span></li>
+          <li><span>India</span></li>
         </ul>
       </div>
     </div>
